@@ -1,70 +1,103 @@
-# Getting Started with Create React App
+# Tic-Tac-Toe Game 🎮
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A classic Tic-Tac-Toe game built using React and JavaScript. This project provides an interactive interface for playing the traditional two-player game.
 
-## Available Scripts
+## ✨ Features
 
-In the project directory, you can run:
+- Interactive 3 × 3 game board.
+- Two-player gameplay (X and O).
+- Track player moves.
+- Detect winning combinations.
+- Detect draw conditions.
+- Restart the game and play again.
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠️ Technologies Used
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **React.js** – Building the user interface.
+- **JavaScript (ES6+)** – Game logic and interactions.
+- **HTML5** – Application structure.
+- **CSS3** – Styling and layout.
+- **npm** – Package management.
 
-### `npm test`
+## 🚀 Getting Started
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Follow these steps to run the project locally.
 
-### `npm run build`
+### Prerequisites
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Node.js
+- npm
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 1. Clone the repository
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+git clone https://github.com/aswaniboby/tic-tac-toe.git
+```
 
-### `npm run eject`
+### 2. Navigate to the project directory
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+cd tic-tac-toe
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 3. Install dependencies
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+npm install
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 4. Start the development server
 
-## Learn More
+```bash
+npm start
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Open your browser and visit:
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+```text
+http://localhost:3000
+```
 
-### Code Splitting
+## 🎯 How to Play
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+1. The game is played by two players.
+2. Player 1 uses **X**.
+3. Player 2 uses **O**.
+4. Players take turns selecting an empty square.
+5. The first player to get three marks in a row, column, or diagonal wins.
+6. If all squares are filled without a winner, the game ends in a draw.
 
-### Analyzing the Bundle Size
+## 📂 Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```text
+tic-tac-toe/
+│
+├── public/
+│
+├── src/
+│   ├── App.js
+│   ├── App.css
+│   ├── index.js
+│   └── index.css
+│
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
-### Making a Progressive Web App
+## 📚 Learning Outcomes
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Through this project, I practised:
 
-### Advanced Configuration
+- React components and state management.
+- JavaScript conditional logic.
+- Handling user interactions and events.
+- Implementing game-winning conditions.
+- Building interactive frontend applications.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## 👩‍💻 Author
 
-### Deployment
+**Aswani Boby**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- GitHub: [@aswaniboby](https://github.com/aswaniboby)
